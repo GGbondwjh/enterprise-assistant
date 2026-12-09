@@ -1,0 +1,4 @@
+
+-r requirements.txt
+pytest>=8.0.0                 # 单元测试（不接真实 API，用 monkeypatch）
+
