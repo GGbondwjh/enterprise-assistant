@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>企业智能知识助手</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>企业智能知识助手</h1>
+    <p class="subtitle">基于 DeepSeek + RAG + Agent · 内部文档问答演示</p>
+
+    <div class="row">
+      <textarea id="question" placeholder="输入问题，例如：年假怎么计算？"></textarea>
+    </div>
+    <div class="row">
+      <label><input type="checkbox" id="useAgent"> 启用 Agent 工具调用</label>
+      <label><input type="checkbox" id="useStream" checked> 流式输出</label>
+      <button id="askBtn">提问</button>
+    </div>
+
+    <div class="answer-box">
+      <div class="label">回答</div>
+      <div id="answer">等待提问…</div>
+    </div>
+    <div class="answer-box">
+      <div class="label">引用来源</div>
+      <div id="sources">—</div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+
