@@ -1,7 +1,5 @@
 """
 rag/rerank.py —— 两阶段检索的重排环节
-
-【本项目的策略】
 默认轻量重排：综合分 = 语义相似度×0.6 + 关键词命中×0.3 + 新鲜度×0.1
 可选 CrossEncoder：RERANK_ENABLED=true 时用 bge-reranker-base 精排，效果更好但更慢。
 """

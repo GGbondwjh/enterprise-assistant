@@ -1,7 +1,5 @@
 """
 rag/retriever.py —— 检索编排（召回 → 重排 → 阈值过滤）
-
-【干什么】
 把 embedder + vectorstore + rerank 串成一条线，对外只暴露 retrieve()。
 pipeline 不关心底层是 TF-IDF 还是本地模型、是 Chroma 还是 FAISS。
 """
