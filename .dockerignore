@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+data/chroma/
+data/cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.git/
+

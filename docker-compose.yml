@@ -1,0 +1,14 @@
+services:
+  assistant:
+    build: .
+    container_name: enterprise-assistant
+    ports:
+      - "8000:8000"
+    # 运行时注入配置，避免把 .env 打进镜像
+    env_file:
+      - .env
+    # 向量库持久化：容器删掉数据还在
+    volumes:
+      - ./data/chroma:/app/data/chroma
+      - ./data/cache:/app/data/cache
+    restart: unless-stopped
